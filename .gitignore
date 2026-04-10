@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# PyTorch model files (too large for GitHub)
+models/*.pth
+models/*.pt
+
+# Data (too large / not redistributable)
+data/train/
+data/test/
+data/validation/
+data/*.csv
+data/*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+venv/
